@@ -1,5 +1,7 @@
 Welcome to the Raphael-Icon-Pack wiki!
 
+Raphael Is Build Upon Candybar Dashboard provided by Dani-Mahardhika - https://github.com/danimahardhika/candybar-library
+
 NOTE- This is my new project, It might have fewer icons than usual, But I am working on a daily basis to add new icons.
   Many Important Icons are missing: Because of the longer review time of Google Play, I cannot update Frequently. So give me some time.
 
